@@ -1,0 +1,61 @@
+# private
+.bash_history
+.gnupg/
+.sudo_as_admin_successful
+
+# system / cache
+.local/
+.snap/
+snap/
+Desktop/
+.thunderbird/
+
+# python
+venv*/
+__pycache__/
+*.pyc
+
+# depthai / sdk
+.depthai_sdk/
+
+# config (selektivnie!)
+.config/
+# cache / system
+.cache/
+.nv/
+.local/share/Trash/
+.thumbnails/
+
+# ROS build
+**/build/
+**/install/
+**/log/
+
+# Node / frontend
+**/node_modules/
+**/dist/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.venv/
+
+# Docker
+**/overlay2/
+**/containers/
+
+# SSH (NIE klucze prywatne)
+.ssh/id_*
+!.ssh/config
+!.ssh/known_hosts
+
+# Archiwa
+*.tar.gz
+*.zip
+*.img
+
+# IDE
+.vscode/
+.idea/
+
